@@ -91,17 +91,17 @@ SQL was used to analyze:
 
 - **₹26.86M** delivered revenue
 - **₹900.20** Average Order Value (AOV)
-- Revenue peaked in **January** and declined after **April**
+- - Monthly revenue stayed fairly steady (**₹0.84M–₹1.04M**) from January 2024 to April 2026
 - **North Indian & Pizza** are leading cuisines
 - **WhatsApp, Google & Instagram** are the top acquisition channels
-- **Pune & Noida** show the highest customer churn
+- **Pune & Noida** have the most churned customers
 - **Cancellation & refund rates are around 20%**
 
 ---
 
 ## Recommendations
 
-- **Investigate revenue decline after April**
+- **Track monthly revenue year by year to spot changes**
 - **Focus promotions on high-performing cuisines and acquisition channels**
 - **Target retention campaigns in high-churn cities**
 - **Improve delivery/order quality to reduce cancellations and refunds**
